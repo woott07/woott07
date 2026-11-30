@@ -33,9 +33,6 @@ I enjoy building practical software, exploring how systems work under the hood, 
 ```bash
 $ now
 
-role
-└── 🎓 Google Student Ambassador
-
 learning
 ├── 🤖 AI / Machine Learning & Data Science Concepts
 ├── 📱 Android Architecture & Jetpack Compose
