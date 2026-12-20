@@ -1,145 +1,88 @@
-<div align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXFpNnBhZTBvN2VocDF1eHJ1Y3E0NWx1NzJnMmRqeG96ejl6NDc0eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zOvBKUUEERdNm/giphy.gif" width="100%" />
-</div>
+# <img src="./images/b9b9fbf45fd39537d599e5e39be34020-removebg-preview.png" width="38" align="center" alt="Pixel cat" /> Md Sowel Rana
 
-# <img src="./images/b9b9fbf45fd39537d599e5e39be34020-removebg-preview.png" width="40" style="vertical-align: middle;" /> Md Sowel Rana <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" style="vertical-align: middle;">
+CS (Computational Science) undergrad at Sister Nivedita University, Kolkata (`2026–2030`).
+I write Rust CLI tools, Python/PyO3 extensions, offline Android apps, and backend servers. Most of my repos start as either a utility I wanted for myself or a benchmark to see how fast I can make something run.
 
-<div align="center">
-  <a href="https://github.com/woott07">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=2DA44E&center=true&vCenter=true&width=550&lines=First-year+B.Tech+CS+Student+%40+Sister+Nivedita+University;Google+Student+Ambassador+%F0%9F%8D%93;Android+%26+Backend+Developer;Building+useful+software.+Shipping+consistently." alt="Typing SVG" />
-  </a>
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-</p>
-
----
-
-## /about <img src="./images/cats.jpg" width="50" style="vertical-align: middle;" />
-
-I'm a **Computer Science** student at **Sister Nivedita University, Kolkata**, passionate about backend development, Android applications, Discord bots, and AI/ML.
-
-I enjoy building practical software, exploring how systems work under the hood, and learning through hands-on experimentation. From offline encrypted Android apps to scalable audio streaming bots, I turn ideas into clean, functional projects.
+[![Email](https://img.shields.io/badge/sowelrana006%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sowelrana006@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-sowel-rana/)
+[![X](https://img.shields.io/badge/@sowel007-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/sowel007)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/mdsowelrana)
 
 ---
 
 ## /now
 
 ```bash
-$ now
+$ cat now.txt
 
-learning
-├── 🤖 AI / Machine Learning & Data Science Concepts
-├── 📱 Android Architecture & Jetpack Compose
-└── 💻 Data Structures & Algorithms
-
-building
-├── 🔋 Battery Life (Encrypted Offline Android App)
-└── 🎵 Snax Bot (Lavalink Music Bot)
+building   -> rust-cli-toolkit (rtr), Python + Rust FFI via PyO3
+studying   -> B.Tech CSE (Computational Science) @ SNU Kolkata (2026-2030)
+practicing -> LeetCode (78 solved) & numerical algorithms from scratch
+off-hours  -> Linux tinkering, side quests, and collecting cat memes
 ```
 
 ---
 
-## /toolbox
+## /projects
 
-| Category | Technologies & Tools |
-|----------|----------------------|
-| **Languages** | Python · JavaScript · Kotlin · C |
-| **Backend & APIs** | Node.js · REST APIs |
-| **Mobile & Web** | Jetpack Compose · HTML · CSS |
-| **Database & Security** | Room · SQLCipher · AndroidX Security |
-| **Tools & Platforms** | Git · GitHub · Linux · CLI · Android Studio · WorkManager |
-| **AI/ML & Data** | AI/ML Fundamentals · Data Science Concepts |
-
----
-
-## /education
-
-- **Sister Nivedita University, Kolkata**
-  - **Degree**: Bachelor of Technology (B.Tech) in Computer Science
-  - **Duration**: July 2026 – May 2030
+| Project | What it does | Stack |
+|---|---|---|
+| **[pyo3-zero-copy-benchmark](https://github.com/woott07/pyo3-zero-copy-benchmark)** | Benchmarks a 1M-row moving average across Pure Python (92.8 ms), Pandas (14.9 ms), and zero-copy Rust (`rust-numpy`), dropping runtime to **2.5 ms** (**37.7x** faster than Python). | `Rust` · `Python` · `PyO3` · `NumPy` |
+| **[rust-cli-toolkit (`rtr`)](https://github.com/woott07/rust-cli-toolkit)** | Zero-dependency cross-platform CLI for recursive file ops (`cp`, `mv`, `rnm`, `del`), inline arithmetic, and self-updating prebuilt binaries (`rtr update`). | `Rust` · `GitHub Actions` |
+| **[batteryLife](https://github.com/woott07/batteryLife)** | Offline-only Android battery and screen-time tracker with no `INTERNET` permission, AES-256 `SQLCipher` Room DB, `WorkManager`, and biometric/PIN lock. | `Kotlin` · `Jetpack Compose` · `SQLCipher` |
+| **[MusicControl (`MacMusic`)](https://github.com/woott07/MusicControl)** | Android remote + Flask server with Zeroconf/mDNS auto-discovery and an AppleScript bridge to control macOS Chrome YouTube playback over Wi-Fi. | `Kotlin` · `Python` · `Flask` · `mDNS` |
+| **[File-Explorer (`DocuScan`)](https://github.com/woott07/File-Explorer)** | Dockerized tabular document inspector for `.xlsx`, `.csv`, `.tsv`, and `.json` with schema profiling, column filters, cell search, and CSV/Excel/JSON exports. | `FastAPI` · `Python` · `Docker` · `Tailwind` |
+| **[Snax-Bot](https://github.com/woott07/Snax-Bot)** & **[Snax-Web](https://woott07.github.io/Snax-Web/)** | Discord music bot using Lavalink (`Kazagumo`/`Shoukaku`) with interactive button controls, autoplay queueing, and rolling-window anti-spam. | `Node.js` · `Discord.js` · `Lavalink` |
+| **[Musico](https://github.com/woott07/Musico)** | Modular Discord moderation bot with button-based member verification, custom RBAC permission storage, and voice management commands. | `Node.js` · `Discord.js v14` |
+| **[TensorTonic-Solutions](https://github.com/woott07/TensorTonic-Solutions)** | Vectorized implementations of optimization and numerical routines (Adam, RMSProp, gradient descent, sigmoid, matrix ops) written from scratch. | `Python` · `NumPy` |
 
 ---
 
-## /certifications & achievements
+## /stack
 
-- 🌟 **Google Student Ambassador**
-- 🐍 **Python for Data Science, AI & Development**
-- 🛡️ **Deloitte Australia** – Technology Job Simulation & Cyber Job Simulation
-- 🌐 **Introduction to HTML, CSS & JavaScript**
-- 🏆 **Fresher's Party Night Challenge II**
-
----
-
-## /recent
-
-> Repositories & work I've been focusing on:
-
-| Repository | Description |
-|:--|:--|
-| [🤖 woott07](https://github.com/woott07/woott07) | My GitHub profile README |
-| [🔋 batteryLife](https://github.com/woott07/batteryLife) | Offline encrypted Android battery & screen-time tracker |
-| [🎵 Snax-Bot](https://github.com/woott07/Snax-Bot) | Lavalink-based Discord music bot |
-| [🧪 Snax-web](https://github.com/woott07/Snax-web) | Discord bot web interface |
+| Area | Tools & Tech |
+|---|---|
+| **Languages** | `Rust` · `Python` · `Kotlin` · `TypeScript` · `JavaScript` · `C` · `C++` · `SQL` |
+| **Systems & Backend** | `PyO3` · `FastAPI` · `Flask` · `Node.js` · `REST APIs` · `Docker` · `Linux` |
+| **Mobile & Security** | `Jetpack Compose` · `Room` · `SQLCipher` · `AndroidX Security` · `WorkManager` |
+| **Data & Tooling** | `NumPy` · `Pandas` · `Matplotlib` · `Git` · `GitHub Actions` · `Android Studio` |
 
 ---
 
-## /stats
+## /highlights
 
-<p align="center">
-  <img src="https://streak-stats.vercel.app/?user=woott07&theme=github-dark-blue&hide_border=false&border_radius=8&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=woott07&show_icons=true&theme=tokyonight&hide_border=false&border_radius=8" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=woott07&layout=compact&theme=tokyonight&hide_border=false&border_radius=8" alt="Top Languages" />
-</p>
+- **Smart India Hackathon 2026:** Shortlisted at the Internal Hackathon with Team Coding Knights for **GramYatra** (`SIH-2026-10-010`), a rural community tourism platform concept for Bengal.
+- **Problem Solving:** 78 LeetCode problems solved (57 Easy, 17 Medium, 4 Hard; 72.41% acceptance) across DP, Union-Find, Bit Manipulation, Hash Tables, and Two Pointers.
 
 ---
 
 ## /contributions
 
-> Every block represents time spent learning and building.
-
 <p align="center">
-  <img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D GitHub Contribution Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg" />
+    <img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D GitHub Contribution Graph" />
+  </picture>
 </p>
 
 ---
 
-## /philosophy
+## /afk
 
-```python
-def alive():
-    while True:
-        sleep()
-        eat()
-        code()
-        repeat()
+```rust
+loop {
+    sleep();
+    eat();
+    ship_something();
+    benchmark_it();
+}
 ```
 
----
-
-## /quote
-
-> *"I wonder if you ever miss me"*
-> — Me
-
----
-
-## /connect
-
-- **Email**: [sowelrana006@gmail.com](mailto:sowelrana006@gmail.com)
-- **LinkedIn**: [Md Rana](https://www.linkedin.com/in/md-sowel-rana/)
-- **GitHub**: [woott07](https://github.com/woott07)
-- **Kaggle**: [Md Sowel Rana](https://www.kaggle.com/mdsowelrana)
-
----
-
-<sub>Thanks for stopping by!</sub>
+<details>
+<summary>cat tax (in case the repos above looked too serious)</summary>
+<br />
+<img src="./images/cats.jpg" width="380" alt="Cats staring intensely" />
+<br />
+<sub><i>"I wonder if you ever miss me"</i> - me to my working code before refactoring</sub>
+</details>
